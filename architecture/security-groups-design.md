@@ -1,0 +1,4 @@
+- Bastion: SSH from my IP
+- Web: HTTP from internet, SSH from bastion
+- App: 8080 from web
+- DB: 3306 from app

@@ -1,0 +1,9 @@
+sg-bastion:
+
+Inbound:
+  - SSH (22) from YOUR_IP/32
+
+Outbound:
+  - SSH (22) to sg-web-tier
+  - SSH (22) to sg-app-tier
+  - SSH (22) to sg-database
